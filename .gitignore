@@ -1,0 +1,10 @@
+# never commit credentials
+.config/gh/hosts.yml
+.ssh/
+.aws/
+.azure/
+.kube/
+.docker/config.json
+*_history
+.z
+.claude.json
