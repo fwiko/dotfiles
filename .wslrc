@@ -1,0 +1,6 @@
+alias e='explorer.exe'
+export WINDOWS_HOME="$(wslpath "$(cd /mnt/c && cmd.exe /c 'echo %USERPROFILE%' 2>/dev/null | tr -d '\r')")/"
+
+# Corporate proxy toggles
+alias pon='export HTTP_PROXY="http://proxy/"; export HTTPS_PROXY="http://proxy/"; export NO_PROXY="localhost,127.0.0.1,10.0.0.0/8,172.16.0.0/12,192.168.0.0/16"; export http_proxy="$HTTP_PROXY"; export https_proxy="$HTTPS_PROXY"; export no_proxy="$NO_PROXY"; echo "Proxy environment variables set."'
+alias poff='unset HTTP_PROXY HTTPS_PROXY NO_PROXY http_proxy https_proxy no_proxy; echo "Proxy environment variables cleared."'
